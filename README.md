@@ -93,6 +93,7 @@
 | Dell | E1914H | | 19 | Yes | | |
 | Dell | SE2717H | LCD/LED| 27 | Partial | Has issues with interlaced modes | New! |
 | Dell | SR2320L | | 23 | Partial | Doesn't remember screen position. A few pixels lost in some modes. | |
+| Dell | ST2110b | | 23 | Unknown | | VGA input works for 15kHz horizontal, 60Hz vertical RGBHV signal from Fujitsu FM-7 |
 | Dell | ST2320L | | 23 | Yes | | |
 | Dell | ST2410 | LCD/LED| 24 | Yes | | |
 | Dell | U2212HM | LCD/LED| 22 | Yes | | |
